@@ -19,13 +19,13 @@ static const char SPRITES[SPR_KINDS][SPR_H][SPR_W + 1] = {   // rows: >= SPR_W+2
         "....DDD.......",
     },
     {   // 1: angelfish - triangular body: pointed nose, tall straight back, one dark bar
-        ".....DDDDD....",
+        "......BBBB....",
         "....BBBB....TT",
         "..BBWBBBB..TT.",
         "BBBBEBBBBBTT..",
         "..BBBBBBB..TT.",
         "....BBBB....TT",
-        ".....DDDDD....",
+        "......BBBB....",
     },
     {   // 2: round - big round body, light belly, short tail
         "...BBBBBB.....",
